@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+@theme {
+  /* Marca Cello, cello y más cello */
+  --color-navy: #183059;
+  --color-navy-deep: #102240;
+  --color-navy-soft: #26467D;
+  --color-ivory: #FDFEFD;
+  --color-mist: #F2F6F5;
+  --color-sage: #426A5A;
+  --color-sage-soft: #E6EFEA;
+
+  /* Sección Mago Diapasón */
+  --color-diapason-green: #104911;
+  --color-diapason-green-light: #1B661D;
+  --color-diapason-amber: #F9A620;
+  --color-diapason-cream: #FFF9EC;
+
+  /* Tipografía */
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    --text-hero: clamp(2.25rem, 1.6rem + 3vw, 3.75rem);
+    --text-h2: clamp(1.75rem, 1.35rem + 1.8vw, 2.75rem);
+    --text-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem);
+    --text-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+    --text-small: 0.875rem;
+  }
+
+  html {
+    font-family: var(--font-body);
+    color: var(--color-navy);
+    background-color: var(--color-ivory);
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-diapason-amber);
+    outline-offset: 3px;
+  }
+}
+
+/* =========================================================
+   Superficies Claymorfismo + Flat limpio
+   ========================================================= */
+.clay-card {
+  background: var(--color-ivory);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(24, 48, 89, 0.08);
+  box-shadow:
+    0 14px 28px -8px rgba(24, 48, 89, 0.12),
+    inset 0 2px 6px rgba(255, 255, 255, 0.9),
+    inset 0 -4px 10px rgba(24, 48, 89, 0.05);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
+}
+
+.clay-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 36px -10px rgba(24, 48, 89, 0.16),
+    inset 0 2px 6px rgba(255, 255, 255, 0.95),
+    inset 0 -4px 10px rgba(24, 48, 89, 0.07);
+}
+
+.clay-card-mist {
+  background: var(--color-mist);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(66, 106, 90, 0.14);
+  box-shadow:
+    0 12px 24px -8px rgba(24, 48, 89, 0.10),
+    inset 0 2px 6px rgba(255, 255, 255, 0.85),
+    inset 0 -4px 10px rgba(66, 106, 90, 0.06);
+}
+
+.clay-card-dark {
+  border-radius: 1.5rem;
+  border: 1px solid rgba(253, 254, 253, 0.14);
+  box-shadow:
+    0 18px 36px -10px rgba(0, 0, 0, 0.35),
+    inset 0 2px 5px rgba(255, 255, 255, 0.18),
+    inset 0 -4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.clay-card-cream {
+  background: var(--color-diapason-cream);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(249, 166, 32, 0.28);
+  box-shadow:
+    0 14px 28px -8px rgba(0, 0, 0, 0.24),
+    inset 0 2px 6px rgba(255, 255, 255, 0.92),
+    inset 0 -4px 10px rgba(16, 73, 17, 0.08);
+}
+
+.clay-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  box-shadow:
+    0 10px 20px -6px rgba(16, 34, 64, 0.32),
+    inset 0 2px 4px rgba(255, 255, 255, 0.35),
+    inset 0 -3px 6px rgba(0, 0, 0, 0.16);
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 180ms ease, filter 180ms ease;
+}
+
+.clay-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+}
+
+.clay-btn:active {
+  transform: translateY(1px);
+}
+
+.clay-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 9999px;
+  box-shadow:
+    0 6px 14px -4px rgba(16, 34, 64, 0.14),
+    inset 0 2px 4px rgba(255, 255, 255, 0.65),
+    inset 0 -2px 5px rgba(24, 48, 89, 0.06);
+}
+
+.text-hero {
+  font-size: var(--text-hero);
+  line-height: 1.08;
+}
+
+.text-h2 {
+  font-size: var(--text-h2);
+  line-height: 1.15;
+}
+
+.text-h3 {
+  font-size: var(--text-h3);
+  line-height: 1.25;
+}
+
+.text-body-fluid {
+  font-size: var(--text-body);
+  line-height: 1.7;
+}
+
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float {
+  animation: float-gentle 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
