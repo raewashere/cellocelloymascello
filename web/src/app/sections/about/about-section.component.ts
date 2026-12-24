@@ -20,7 +20,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
         <div class="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <!-- Portraits -->
           <div class="lg:col-span-5 space-y-6">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               @for (photo of about().photos; track photo.id; let idx = $index) {
                 <figure class="clay-card overflow-hidden">
                   @if (photo.isPlaceholder) {
@@ -48,7 +48,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
                       [src]="photo.src"
                       [alt]="photo.alt"
                       loading="lazy"
-                      class="w-full aspect-[4/5] object-cover"
+                      class="w-full aspect-[4/5] object-cover object-top"
                     />
                   }
                   <figcaption class="px-5 py-3.5 text-xs font-semibold text-sage bg-ivory">

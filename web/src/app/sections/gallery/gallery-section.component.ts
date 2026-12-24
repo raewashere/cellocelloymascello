@@ -19,7 +19,7 @@ import { YoutubeFacadeComponent } from '../../shared/youtube-facade/youtube-faca
           subtitle="Asómate a nuestras clases, recitales y momentos musicales con alumnos y tu maestra"
         />
 
-        <!-- 1. Photo Carousel (10 Photos) -->
+        <!-- 1. Photo Carousel -->
         <div class="mt-14">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
             <div>
@@ -101,9 +101,9 @@ import { YoutubeFacadeComponent } from '../../shared/youtube-facade/youtube-faca
             </div>
           }
 
-          <!-- Thumbnail / Indicator strip (10 slots) -->
+          <!-- Thumbnail / Indicator strip -->
           <div
-            class="mt-5 grid grid-cols-5 sm:grid-cols-10 gap-2.5"
+            class="mt-5 grid grid-cols-3 sm:grid-cols-6 gap-2.5"
             role="tablist"
             aria-label="Seleccionar fotografía del carrusel"
           >

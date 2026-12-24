@@ -58,7 +58,7 @@
   - Mago Diapasón 2: `#F9A620` (Ámbar cálido / dorado)
 * **Estilo visual:** **Claymorfismo + Flat limpio** (elementos 3D suaves y juguetones que atraen a niñas y niños, combinados con estructura limpia y ordenada que transmite confianza a madres y padres).
 * **Fotografías:**
-  - [ ] Pendientes de entrega por el cliente (colocar en `assets/teacher/` y `assets/gallery/`). Se usarán placeholders estilizados mientras se entregan.
+  - [x] Entregadas e integradas en WebP (4 fotos de la maestra en `assets/teacher/` y 6 fotos de galería en `assets/gallery/`).
 * **Videos de YouTube:**
   - [x] Entregados (3 de alumnos + 4 de la maestra).
 
@@ -70,6 +70,6 @@
 * **Frecuencia de actualización:** Baja/Media (fotos, videos, FAQs o nuevas sedes editables desde archivos estructurados `data/*.data.ts`).
 * **Pendientes por confirmar con la clienta:**
   1. ~~Verificar enlaces de Google Maps de **Sede Tlaxcala** y **Sede CDMX (Narvarte)**~~ ✅ Resuelto: Sede Tlaxcala (`https://maps.google.com/?cid=11578147712096132568`) y Sede CDMX (`https://maps.app.goo.gl/FJjetqJv7r1UAxfC6`).
-  2. Fotografías de la maestra (2–4 fotos) y de la galería (10 fotos).
+  2. ~~Fotografías de la maestra (2–4 fotos) y de la galería (10 fotos).~~ ✅ Resuelto: 4 fotos de maestra y 6 fotos de galería optimizadas e integradas.
   3. Confirmación/ajuste de las 5 Preguntas Frecuentes y horarios de atención si se desean mostrar.
   4. Compra del dominio `cellocelloymascello.com`.

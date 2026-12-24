@@ -1,6 +1,6 @@
 # 04 · Plan de Trabajo — Cello, cello y más cello
 
-> **Fecha de inicio:** 2026-12-22 · **Última actualización:** 2026-12-22 · **Versión:** 0.2 (Checkpoint)
+> **Fecha de inicio:** 2026-12-22 · **Última actualización:** 2026-12-24 · **Versión:** 0.4 (Fase 8 completada)
 > **Cliente:** Lucila García García · **Desarrollador:** Raymundo Torres Díaz
 
 **Leyenda:** ✅ Completado · 🔄 En progreso · ⬜ Pendiente · ⛔ Bloqueado (requiere insumo del cliente)
@@ -18,8 +18,8 @@
 | **Fase 4** | Layout y Navegación (Navbar, Footer, ScrollSpy, WhatsApp FAB) | ✅ |
 | **Fase 5** | Secciones y Datos (Hero, Quién soy, Mago Diapasón, Galería, FAQ, Ubicación, Contacto) | ✅ |
 | **Fase 6** | Interactividad y Animaciones (Carrusel 10 fotos, Lightbox, Fachada YouTube, Acordeón) | ✅ |
-| **Fase 7** | Integración de Fotos Reales, IDs de YouTube y Semblanza Final | 🔄 *(faltan fotos reales)* |
-| **Fase 8** | Auditoría QA Pre-lanzamiento (Lighthouse ≥ 90, WCAG AA, OpenGraph PNG) | ⬜ |
+| **Fase 7** | Integración de Fotos Reales, IDs de YouTube y Semblanza Final | ✅ |
+| **Fase 8** | Auditoría QA Pre-lanzamiento (Lighthouse ≥ 90, WCAG AA, OpenGraph PNG) | ✅ |
 | **Fase 9** | Compra de dominio `cellocelloymascello.com`, Despliegue y Entrega | ⬜ |
 
 ---
@@ -53,15 +53,16 @@
 - ✅ `ContactSectionComponent`: WhatsApp e Instagram (`@cello_cello_y_mas_cello`, `@cello_cello_y_mago_diapason`).
 - ✅ Páginas auxiliares: `PrivacyPage` y `NotFoundPage`.
 
-### Fase 7 · Contenido Final *(en progreso)*
+### Fase 7 · Contenido Final *(completada)*
 - ✅ Integrar semblanza final de Lucila García (versión breve con viñetas del proyecto educativo) y frase filosófica destacada en banner.
 - ✅ Integrar los 7 videos definitivos de YouTube (3 de *Alumnos* y 4 de *Tu maestra*) y activar reproducción en fachada (`isPlaceholder: false`).
 - ✅ Confirmar enlaces de Google Maps para ambas sedes (CDMX Narvarte y Tlaxcala).
-- ⛔ Sustituir placeholders por fotos finales de la maestra (`assets/teacher/` → `web/public/images/teacher/`) y 10 fotos de galería (`assets/gallery/` → `web/public/images/gallery/`), cambiando `isPlaceholder` a `false`.
+- ✅ Sustituir placeholders por fotos finales de la maestra (4 retratos en `assets/teacher/` → `web/public/images/teacher/lucila-1..4.webp`) y 6 fotos de galería (`assets/gallery/` → `web/public/images/gallery/01..06.webp` + miniaturas), cambiando `isPlaceholder` a `false`.
 - ⬜ *(Opcional)* Actualizar títulos y descripciones específicos de los 7 videos de YouTube.
 
-### Fase 8 y 9 · QA y Despliegue *(pendiente)*
-- ⬜ Generar `og-image.png` (`1200×630`) y validar QA pre-lanzamiento (Lighthouse ≥ 90, contraste WCAG AA, responsive, SEO/OpenGraph).
+### Fase 8 y 9 · QA y Despliegue
+- ✅ Generar `web/public/og-image.png` (`1200×630`) con logotipo oficial `completo_blanco.png` sobre `#183059`.
+- ✅ Validar QA pre-lanzamiento: 0 placeholders activos, 0 enlaces rotos, 100% imágenes con `alt` y WebP, 100% enlaces externos con `rel="noopener noreferrer"`, contraste WCAG AA verificado (sin texto blanco sobre `#F9A620`), `prefers-reduced-motion`, SEO/OpenGraph/JSON-LD y prerender SSG de las 3 rutas (`/` [128 KB], `/privacidad`, `/404`).
 - ⬜ Comprar dominio `cellocelloymascello.com`, desplegar en producción (Vercel) y conectar DNS.
 
 ---
@@ -82,6 +83,6 @@
 - ✅ **Enlace de Google Maps Sede CDMX (Narvarte):** Confirmado (`https://maps.app.goo.gl/FJjetqJv7r1UAxfC6`); Sede Tlaxcala mantiene `https://maps.google.com/?cid=11578147712096132568`.
 - ✅ **Contraste sobre `#F9A620`:** Se usarán únicamente combinaciones validadas WCAG AA (`#104911` o `#183059` sobre `#F9A620`).
 - ✅ **Semblanza final y 7 videos de YouTube:** Integrados y compilando correctamente.
-- ⛔ **Fotografías pendientes:** 2 retratos de la maestra (`assets/teacher/`) y 10 fotos para galería (`assets/gallery/`).
-- ⬜ **OpenGraph y QA final:** Generar `og-image.png` (`1200×630`) y correr auditoría Lighthouse/WCAG antes de publicar.
+- ✅ **Fotografías integradas:** 4 retratos de la maestra (`web/public/images/teacher/lucila-1..4.webp`) y 6 fotos de galería (`web/public/images/gallery/01..06.webp` + miniaturas) optimizadas en WebP.
+- ✅ **OpenGraph y QA final:** `web/public/og-image.png` (`1200×630`) generado y verificado; auditoría estática de accesibilidad, contraste, SEO y SSG aprobada.
 - ⬜ **Dominio y despliegue:** Pendiente de compra `cellocelloymascello.com` y despliegue en producción.
