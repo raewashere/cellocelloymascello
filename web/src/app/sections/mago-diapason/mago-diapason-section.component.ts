@@ -46,7 +46,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
               <h3 class="mt-4 text-h3 font-bold text-diapason-green">
                 {{ stage.title }}
               </h3>
-              <p class="mt-3 text-base text-diapason-green/90 leading-relaxed">
+              <p class="mt-3 text-base text-diapason-green/90 leading-relaxed text-justify hyphens-auto">
                 {{ stage.description }}
               </p>
             </article>
@@ -76,7 +76,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
               <h3 class="font-display text-xl font-bold text-ivory">
                 Información oficial y contacto
               </h3>
-              <p class="mt-2 text-sm text-ivory/85 leading-relaxed">
+              <p class="mt-2 text-sm text-ivory/85 leading-relaxed text-justify hyphens-auto">
                 {{ mago().creatorNote }}
               </p>
             </div>

@@ -1,7 +1,8 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ContentService } from '../../core/services/content.service';
-import { IconComponent } from '../../shared/icon/icon.component';
+import { SocialLink } from '../../core/models/content.models';
+import { IconComponent, IconName } from '../../shared/icon/icon.component';
 
 @Component({
   selector: 'app-footer',
@@ -74,7 +75,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
                     rel="noopener noreferrer"
                     class="flex items-center gap-2 text-ivory/85 hover:text-diapason-amber transition-colors"
                   >
-                    <app-icon name="instagram" cssClass="w-4 h-4" />
+                    <app-icon [name]="getSocialIcon(social.platform)" cssClass="w-4 h-4" />
                     <span>{{ social.handle }}</span>
                   </a>
                 }
@@ -99,4 +100,15 @@ export class FooterComponent {
   readonly site = this.content.site;
   readonly whatsappUrl = this.content.getWhatsappUrl();
   readonly year = new Date().getFullYear();
+
+  getSocialIcon(platform: SocialLink['platform']): IconName {
+    switch (platform) {
+      case 'facebook':
+        return 'facebook';
+      case 'whatsapp':
+        return 'whatsapp';
+      default:
+        return 'instagram';
+    }
+  }
 }

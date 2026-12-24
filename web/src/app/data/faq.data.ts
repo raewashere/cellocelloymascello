@@ -17,7 +17,7 @@ export const FAQ_DATA: FaqItem[] = [
     id: 'faq-3',
     question: '¿En qué sedes se imparten las clases?',
     answer:
-      'Contamos con dos sedes presenciales: Ciudad de México (en las cercanías de la colonia Narvarte) y Tlaxcala, Tlaxcala. Escríbenos por WhatsApp para conocer los días y horarios disponibles en la sede que te quede mejor.',
+      'Contamos con dos sedes presenciales: en Ciudad de México (cercanías de la colonia Narvarte) impartimos clases de violonchelo, y en Tlaxcala, Tlaxcala ofrecemos tanto clases de violonchelo como educación musical temprana con el método Mago Diapasón. Escríbenos por WhatsApp para conocer los días y horarios disponibles.',
   },
   {
     id: 'faq-4',
@@ -29,6 +29,6 @@ export const FAQ_DATA: FaqItem[] = [
     id: 'faq-5',
     question: '¿Cómo puedo agendar una clase muestra o pedir informes de costos y horarios?',
     answer:
-      'La forma más rápida es enviándonos un mensaje directo por WhatsApp al +52 55 6113 5670 indicando la sede de tu interés (CDMX Narvarte o Tlaxcala), la edad del estudiante y el programa (Violonchelo o Mago Diapasón).',
+      'La forma más rápida es enviándonos un mensaje directo por WhatsApp al +52 55 6113 5670 indicando la sede de tu interés (CDMX Narvarte para violonchelo, o Tlaxcala para violonchelo y Mago Diapasón) y la edad del estudiante.',
   },
 ];

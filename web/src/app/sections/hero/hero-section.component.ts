@@ -138,7 +138,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
                 </div>
 
                 <h3 class="text-h3 font-bold text-navy">{{ program.title }}</h3>
-                <p class="mt-3 text-sm sm:text-base text-navy/85 leading-relaxed">
+                <p class="mt-3 text-sm sm:text-base text-navy/85 leading-relaxed text-justify hyphens-auto">
                   {{ program.description }}
                 </p>
 

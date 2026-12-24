@@ -6,7 +6,7 @@ export interface NavItem {
 
 export interface SocialLink {
   id: string;
-  platform: 'whatsapp' | 'instagram' | 'web';
+  platform: 'whatsapp' | 'instagram' | 'facebook' | 'web';
   label: string;
   handle: string;
   url: string;
@@ -52,6 +52,7 @@ export interface AboutBlock {
   title: string;
   paragraphs: string[];
   bullets?: string[];
+  photoId?: string;
 }
 
 export interface TeacherPhoto {
@@ -69,6 +70,7 @@ export interface AboutContent {
   teacherRole: string;
   quote: string;
   quoteAuthor: string;
+  quotePhotoId?: string;
   blocks: AboutBlock[];
   photos: TeacherPhoto[];
 }

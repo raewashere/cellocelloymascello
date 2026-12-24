@@ -14,7 +14,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
         <app-section-header
           badge="Ubicación"
           title="Dos sedes para acompañarte de cerca"
-          subtitle="Impartimos clases presenciales en Ciudad de México (zona Narvarte) y Tlaxcala"
+          subtitle="Clases de violonchelo en Ciudad de México (zona Narvarte) y ambos programas (Violonchelo y Mago Diapasón) en Tlaxcala"
         />
 
         <div class="mt-14 grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -31,7 +31,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
                   </div>
                 </div>
 
-                <p class="text-body-fluid text-navy/85">
+                <p class="text-body-fluid text-navy/85 text-justify hyphens-auto">
                   {{ campus.description }}
                 </p>
 

@@ -47,7 +47,7 @@ export class HomePageComponent implements OnDestroy {
   constructor() {
     this.seo.update(
       'Clases de Violonchelo y Mago Diapasón | Cello, cello y más cello',
-      'Escuela de violonchelo y educación musical temprana (método Mago Diapasón) dirigida por Lucila García García en CDMX (Narvarte) y Tlaxcala.',
+      'Clases de violonchelo en CDMX (Narvarte) y Tlaxcala, y educación musical temprana (método Mago Diapasón) en Tlaxcala. Escuela dirigida por Lucila García García.',
       { canonicalPath: '/', robots: 'index, follow' }
     );
 

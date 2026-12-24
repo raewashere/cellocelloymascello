@@ -1,7 +1,8 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { ContentService } from '../../core/services/content.service';
+import { SocialLink } from '../../core/models/content.models';
 import { SectionHeaderComponent } from '../../shared/section-header/section-header.component';
-import { IconComponent } from '../../shared/icon/icon.component';
+import { IconComponent, IconName } from '../../shared/icon/icon.component';
 
 @Component({
   selector: 'app-contact-section',
@@ -28,8 +29,8 @@ import { IconComponent } from '../../shared/icon/icon.component';
                 Agenda tus clases de Violonchelo o Mago Diapasón por WhatsApp
               </h3>
               <p class="mt-3 text-base text-ivory/85 leading-relaxed">
-                Cuéntanos la edad del estudiante, la sede de tu preferencia (CDMX Narvarte o Tlaxcala)
-                y si buscan clases de violonchelo o educación musical temprana.
+                Cuéntanos la edad del estudiante y la sede de tu preferencia: CDMX Narvarte
+                (clases de violonchelo) o Tlaxcala (violonchelo y Mago Diapasón).
               </p>
             </div>
 
@@ -46,7 +47,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
             </div>
           </div>
 
-          <!-- Instagram Community Cards -->
+          <!-- Social Community Cards -->
           <div class="lg:col-span-5 flex flex-col gap-5">
             @for (social of site().socialLinks; track social.id) {
               <a
@@ -57,13 +58,9 @@ import { IconComponent } from '../../shared/icon/icon.component';
               >
                 <div
                   class="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 shadow-md"
-                  [class]="
-                    social.id === 'ig-mago'
-                      ? 'bg-diapason-green text-ivory'
-                      : 'bg-navy text-ivory'
-                  "
+                  [class]="getSocialBadgeClass(social)"
                 >
-                  <app-icon name="instagram" cssClass="w-6 h-6" />
+                  <app-icon [name]="getSocialIcon(social.platform)" cssClass="w-6 h-6" />
                 </div>
                 <div class="min-w-0 flex-1">
                   <div class="flex items-center justify-between gap-2">
@@ -92,4 +89,25 @@ export class ContactSectionComponent {
 
   readonly site = this.content.site;
   readonly whatsappUrl = this.content.getWhatsappUrl();
+
+  getSocialIcon(platform: SocialLink['platform']): IconName {
+    switch (platform) {
+      case 'facebook':
+        return 'facebook';
+      case 'whatsapp':
+        return 'whatsapp';
+      default:
+        return 'instagram';
+    }
+  }
+
+  getSocialBadgeClass(social: SocialLink): string {
+    if (social.id === 'ig-mago') {
+      return 'bg-diapason-green text-ivory';
+    }
+    if (social.platform === 'facebook') {
+      return 'bg-navy-soft text-ivory';
+    }
+    return 'bg-navy text-ivory';
+  }
 }

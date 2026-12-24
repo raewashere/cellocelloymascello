@@ -18,7 +18,7 @@
 
   /* Tipografía */
   --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
-  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Nunito", ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {

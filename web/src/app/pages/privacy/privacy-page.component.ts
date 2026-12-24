@@ -18,7 +18,7 @@ import { ContentService } from '../../core/services/content.service';
           ← Volver al inicio
         </a>
 
-        <article class="clay-card p-8 sm:p-10 space-y-6 text-navy/90">
+        <article class="clay-card p-8 sm:p-10 space-y-6 text-navy/90 text-justify hyphens-auto">
           <div>
             <span class="clay-pill bg-sage-soft text-sage px-3.5 py-1 text-xs font-bold uppercase">
               Privacidad
@@ -39,7 +39,7 @@ import { ContentService } from '../../core/services/content.service';
             <p class="leading-relaxed">
               Este sitio web no cuenta con formularios de registro ni almacena bases de datos de usuarios.
               Los únicos datos que podrías compartir son aquellos que nos envías voluntariamente vía
-              WhatsApp o Instagram (como nombre, teléfono, edad aproximada del estudiante y sede de interés).
+              WhatsApp, Instagram o Facebook (como nombre, teléfono, edad aproximada del estudiante y sede de interés).
             </p>
           </div>
 
@@ -55,7 +55,7 @@ import { ContentService } from '../../core/services/content.service';
           <div class="space-y-2">
             <h2 class="font-display text-xl font-bold text-navy">3. Enlaces externos y videos</h2>
             <p class="leading-relaxed">
-              Nuestro sitio enlaza a servicios de terceros como WhatsApp, Instagram, Google Maps,
+              Nuestro sitio enlaza a servicios de terceros como WhatsApp, Instagram, Facebook, Google Maps,
               Mago Diapasón y YouTube (modo sin cookies hasta que decidas reproducir un video). Cada
               plataforma se rige por su propia política de privacidad.
             </p>

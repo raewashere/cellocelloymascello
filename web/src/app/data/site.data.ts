@@ -43,6 +43,14 @@ export const SITE_DATA: SiteConfig = {
       url: 'https://www.instagram.com/cello_cello_y_mago_diapason/',
       description: 'Actividades lúdicas, estimulación temprana y música para bebés y peques.',
     },
+    {
+      id: 'fb-cello',
+      platform: 'facebook',
+      label: 'Facebook',
+      handle: 'Cello, cello y más cello',
+      url: 'https://www.facebook.com/share/1A5jsLrHx5/',
+      description: 'Noticias, avisos de inscripciones, recitales y comunidad en Facebook.',
+    },
   ],
   heroHighlights: [
     {
@@ -53,12 +61,12 @@ export const SITE_DATA: SiteConfig = {
     {
       icon: 'music',
       title: 'Método Mago Diapasón',
-      subtitle: 'Estimulación musical desde 1 año y lectura de partituras a partir de los 3 años.',
+      subtitle: 'Estimulación musical desde 1 año y lectura de partituras desde los 3 años (Sede Tlaxcala).',
     },
     {
       icon: 'map',
       title: 'CDMX (Narvarte) y Tlaxcala',
-      subtitle: 'Dos sedes presenciales pensadas para aprender en un ambiente cálido y seguro.',
+      subtitle: 'Clases de violonchelo en CDMX y ambos programas (Violonchelo y Mago Diapasón) en Tlaxcala.',
     },
   ],
   programs: [
@@ -96,18 +104,18 @@ export const SITE_DATA: SiteConfig = {
     },
     {
       id: 'mago-diapason-card',
-      badge: 'Educación Temprana',
+      badge: 'Sede Tlaxcala',
       title: 'Método Mago Diapasón',
       ageRange: 'Desde 1 año de edad',
       description:
-        'Educación musical temprana creada por Paqui Castro que despierta el oído musical y enseña a leer partituras mediante cuentos y juego.',
+        'Educación musical temprana creada por Paqui Castro que despierta el oído musical y enseña a leer partituras mediante cuentos y juego (disponible en Sede Tlaxcala).',
       points: [
         'Desde 1 año: estimulación musical y desarrollo del oído',
         'Desde 3 años: lectura real de partituras jugando',
-        'Acompañamiento cercano para familias primerizas',
+        'Acompañamiento cercano para familias primerizas en Tlaxcala',
       ],
       whatsappText:
-        '¡Hola Lucila! Quiero informes sobre las clases de Mago Diapasón para mi peque.',
+        '¡Hola Lucila! Quiero informes sobre las clases de Mago Diapasón en Tlaxcala para mi peque.',
       theme: 'diapason',
     },
   ],

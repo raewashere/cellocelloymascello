@@ -50,7 +50,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
                   [id]="'faq-panel-' + item.id"
                   role="region"
                   [attr.aria-labelledby]="'faq-btn-' + item.id"
-                  class="px-6 pb-6 pt-1 text-sm sm:text-base text-navy/85 leading-relaxed border-t border-navy/5"
+                  class="px-6 pb-6 pt-1 text-sm sm:text-base text-navy/85 leading-relaxed text-justify hyphens-auto border-t border-navy/5"
                 >
                   {{ item.answer }}
                 </div>
