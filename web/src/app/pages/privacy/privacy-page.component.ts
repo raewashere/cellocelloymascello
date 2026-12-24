@@ -82,8 +82,9 @@ export class PrivacyPageComponent {
 
   constructor() {
     this.seo.update(
-      'Aviso de Privacidad · Cello, cello y más cello',
-      'Aviso de privacidad de la escuela de música Cello, cello y más cello en CDMX y Tlaxcala.'
+      'Aviso de Privacidad | Cello, cello y más cello',
+      'Aviso de privacidad de la escuela de música Cello, cello y más cello en CDMX y Tlaxcala.',
+      { canonicalPath: '/privacidad', robots: 'index, follow' }
     );
   }
 }

@@ -61,8 +61,9 @@ export class NotFoundPageComponent {
 
   constructor() {
     this.seo.update(
-      'Página no encontrada · Cello, cello y más cello',
-      'La página solicitada no existe en Cello, cello y más cello.'
+      'Página no encontrada | Cello, cello y más cello',
+      'La página solicitada no existe en Cello, cello y más cello.',
+      { canonicalPath: '/404', robots: 'noindex, nofollow' }
     );
   }
 }

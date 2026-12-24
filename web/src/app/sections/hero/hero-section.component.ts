@@ -32,7 +32,7 @@ import { IconComponent } from '../../shared/icon/icon.component';
             </span>
 
             <h1 class="text-hero font-bold tracking-tight text-ivory">
-              Música cercana, divertida y a tu propio ritmo
+              Clases de violonchelo y Mago Diapasón: música cercana y a tu propio ritmo
             </h1>
 
             <p class="mt-5 text-body-fluid text-ivory/90 max-w-2xl mx-auto lg:mx-0">
