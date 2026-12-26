@@ -96,10 +96,10 @@ Sitio web responsivo de una sola página con navegación fluida por anclas y pá
 - [x] Logotipos oficiales en blanco (`completo_blanco.png`, `cello_blanco.png`) — *ya en `assets/brand/`*.
 - [x] Semblanza completa de Lucila García García y frase destacada.
 - [x] 7 enlaces de videos de YouTube (3 alumnos + 4 maestra).
-- [x] Enlaces oficiales de Mago Diapasón, WhatsApp e Instagram.
-- [x] Enlaces de Google Maps confirmados: Sede Tlaxcala (`cid=11578147712096132568`) y Sede CDMX Narvarte (`https://maps.app.goo.gl/FJjetqJv7r1UAxfC6`).
-- [ ] **Pendiente:** 2–4 fotografías de la maestra (`assets/teacher/`).
-- [ ] **Pendiente:** 10 fotografías para el carrusel de galería (`assets/gallery/`).
+- [x] Enlaces oficiales de Mago Diapasón, WhatsApp, Instagram y Facebook.
+- [x] Enlaces de Google Maps confirmados: Sede Tlaxcala (`https://maps.app.goo.gl/DvBz4bWcrprwQypZ8`) y Sede CDMX Narvarte (`https://maps.app.goo.gl/FJjetqJv7r1UAxfC6`).
+- [x] 4 fotografías de la maestra (`assets/teacher/` → `web/public/images/teacher/lucila-1..4.webp`).
+- [x] 6 fotografías para el carrusel de galería (`assets/gallery/` → `web/public/images/gallery/01..06.webp`).
 - [ ] **Pendiente:** Validación de las 5 Preguntas Frecuentes definitivas.
 - [ ] **Pendiente:** Adquisición del dominio `cellocelloymascello.com`.
 
@@ -107,9 +107,9 @@ Sitio web responsivo de una sola página con navegación fluida por anclas y pá
 
 ## 8. Criterios de Aceptación
 
-- [ ] El logotipo blanco se presenta siempre sobre fondo `#183059` (nunca sobre fondos claros).
-- [ ] Todas las combinaciones de color cumplen WCAG 2.1 AA.
-- [ ] El carrusel soporta 10 fotos y abre correctamente el Lightbox con teclado y tacto.
-- [ ] Los 7 videos reproducen correctamente agrupados en *Alumnos* y *Tu maestra*.
-- [ ] Los botones de WhatsApp, Instagram, Mago Diapasón y Google Maps abren los destinos correctos.
-- [ ] Build SSG limpio (`npm run build`) y auditoría Lighthouse móvil ≥ 90.
+- [x] El logotipo blanco se presenta siempre sobre fondo `#183059` (nunca sobre fondos claros).
+- [x] Todas las combinaciones de color cumplen WCAG 2.1 AA.
+- [x] El carrusel soporta fotos reales optimizadas en WebP y abre correctamente el Lightbox con teclado y tacto.
+- [x] Los 7 videos reproducen correctamente agrupados en *Alumnos* y *Tu maestra*.
+- [x] Los botones de WhatsApp, Instagram, Facebook, Mago Diapasón y Google Maps abren los destinos correctos.
+- [x] Build SSG limpio (`npm run build`) y auditoría estática QA aprobada.

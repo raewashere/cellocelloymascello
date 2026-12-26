@@ -1,6 +1,6 @@
 # 04 · Plan de Trabajo — Cello, cello y más cello
 
-> **Fecha de inicio:** 2026-12-22 · **Última actualización:** 2026-12-24 · **Versión:** 0.4 (Fase 8 completada)
+> **Fecha de inicio:** 2026-12-22 · **Última actualización:** 2026-12-26 · **Versión:** 0.5 (Fase 8 completada + ajustes post-revisión)
 > **Cliente:** Lucila García García · **Desarrollador:** Raymundo Torres Díaz
 
 **Leyenda:** ✅ Completado · 🔄 En progreso · ⬜ Pendiente · ⛔ Bloqueado (requiere insumo del cliente)
@@ -39,7 +39,7 @@
 - ✅ Copiar logotipos a `web/public/brand/`.
 
 ### Fase 3 y 4 · Design System y Layout
-- ✅ Configurar fuentes (`Fredoka` + `Plus Jakarta Sans`) y tokens de color en `styles.css`.
+- ✅ Configurar fuentes (`Fredoka` + `Nunito`) y tokens de color en `styles.css`.
 - ✅ Implementar utilidades de Claymorfismo + Flat limpio y soporte `prefers-reduced-motion`.
 - ✅ Construir `NavbarComponent` (sticky sobre `#183059`), `FooterComponent`, `WhatsappFabComponent` y `ScrollSpyService`.
 
@@ -50,7 +50,7 @@
 - ✅ `GallerySectionComponent`: Carrusel de 10 fotos + Lightbox + tabs de Videos (*Alumnos* [3] y *Tu maestra* [4]) con fachada YouTube.
 - ✅ `FaqSectionComponent`: Acordeón accesible con 5 preguntas iniciales.
 - ✅ `LocationsSectionComponent`: Sedes Tlaxcala y CDMX (Narvarte) con enlaces a Google Maps.
-- ✅ `ContactSectionComponent`: WhatsApp e Instagram (`@cello_cello_y_mas_cello`, `@cello_cello_y_mago_diapason`).
+- ✅ `ContactSectionComponent`: WhatsApp, Instagram (`@cello_cello_y_mas_cello`, `@cello_cello_y_mago_diapason`) y Facebook.
 - ✅ Páginas auxiliares: `PrivacyPage` y `NotFoundPage`.
 
 ### Fase 7 · Contenido Final *(completada)*
@@ -73,14 +73,14 @@
 |---|---|---|
 | 2026-12-22 | Usar fachada ligera (*click-to-play*) para los 7 videos de YouTube | Cargar 7 iframes simultáneamente degradaría Lighthouse Mobile por debajo de 60; la fachada mantiene ≥ 90. |
 | 2026-12-22 | Usar texto `#104911` o `#183059` sobre botones `#F9A620` (nunca blanco) | `#FDFEFD` sobre `#F9A620` da 2.08:1 (falla WCAG AA); con `#104911` da 4.68:1 y con `#183059` da 6.26:1. |
-| 2026-12-22 | Tipografía `Fredoka` (Display) + `Plus Jakarta Sans` (Body) | Armoniza con los trazos redondeados del logo y refuerza el estilo Claymorfismo + Flat limpio. |
+| 2026-12-24 | Tipografía `Fredoka` (Display) + `Nunito` (Body) | Sustituye a `Plus Jakarta Sans` para armonizar mejor con los trazos redondeados del logo y el estilo Claymorfismo + Flat limpio. |
 | 2026-12-22 | Destacar frase filosófica de Lucila como banner de ancho completo | Requisito prioritario del cliente para dar máximo énfasis a su filosofía pedagógica al cierre de la semblanza. |
 
 ---
 
 ## 4. Decisiones Abiertas / Bloqueos
 
-- ✅ **Enlace de Google Maps Sede CDMX (Narvarte):** Confirmado (`https://maps.app.goo.gl/FJjetqJv7r1UAxfC6`); Sede Tlaxcala mantiene `https://maps.google.com/?cid=11578147712096132568`.
+- ✅ **Enlace de Google Maps Sede CDMX (Narvarte):** Confirmado (`https://maps.app.goo.gl/FJjetqJv7r1UAxfC6`); Sede Tlaxcala actualizada a `https://maps.app.goo.gl/DvBz4bWcrprwQypZ8`.
 - ✅ **Contraste sobre `#F9A620`:** Se usarán únicamente combinaciones validadas WCAG AA (`#104911` o `#183059` sobre `#F9A620`).
 - ✅ **Semblanza final y 7 videos de YouTube:** Integrados y compilando correctamente.
 - ✅ **Fotografías integradas:** 4 retratos de la maestra (`web/public/images/teacher/lucila-1..4.webp`) y 6 fotos de galería (`web/public/images/gallery/01..06.webp` + miniaturas) optimizadas en WebP.

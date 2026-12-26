@@ -26,7 +26,7 @@ export const LOCATIONS_DATA: CampusLocation[] = [
       'Clases de Violonchelo (iniciación, profesional y adultos)',
       'Educación musical temprana (Método Mago Diapasón)',
     ],
-    mapsUrl: 'https://maps.google.com/?cid=11578147712096132568',
+    mapsUrl: 'https://maps.app.goo.gl/DvBz4bWcrprwQypZ8',
     whatsappText:
       '¡Hola Lucila! Quiero informes y horarios para la Sede Tlaxcala.',
   },
