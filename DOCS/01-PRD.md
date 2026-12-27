@@ -101,7 +101,7 @@ Sitio web responsivo de una sola página con navegación fluida por anclas y pá
 - [x] 4 fotografías de la maestra (`assets/teacher/` → `web/public/images/teacher/lucila-1..4.webp`).
 - [x] 6 fotografías para el carrusel de galería (`assets/gallery/` → `web/public/images/gallery/01..06.webp`).
 - [ ] **Pendiente:** Validación de las 5 Preguntas Frecuentes definitivas.
-- [ ] **Pendiente:** Adquisición del dominio `cellocelloymascello.com`.
+- [x] Adquisición del dominio `cellocelloymascello.com`.
 
 ---
 

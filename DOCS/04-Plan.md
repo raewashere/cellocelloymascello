@@ -20,7 +20,7 @@
 | **Fase 6** | Interactividad y Animaciones (Carrusel 10 fotos, Lightbox, Fachada YouTube, Acordeón) | ✅ |
 | **Fase 7** | Integración de Fotos Reales, IDs de YouTube y Semblanza Final | ✅ |
 | **Fase 8** | Auditoría QA Pre-lanzamiento (Lighthouse ≥ 90, WCAG AA, OpenGraph PNG) | ✅ |
-| **Fase 9** | Compra de dominio `cellocelloymascello.com`, Despliegue y Entrega | ⬜ |
+| **Fase 9** | Despliegue en producción y conexión DNS (`cellocelloymascello.com`) | 🔄 |
 
 ---
 
@@ -63,7 +63,8 @@
 ### Fase 8 y 9 · QA y Despliegue
 - ✅ Generar `web/public/og-image.png` (`1200×630`) con logotipo oficial `completo_blanco.png` sobre `#183059`.
 - ✅ Validar QA pre-lanzamiento: 0 placeholders activos, 0 enlaces rotos, 100% imágenes con `alt` y WebP, 100% enlaces externos con `rel="noopener noreferrer"`, contraste WCAG AA verificado (sin texto blanco sobre `#F9A620`), `prefers-reduced-motion`, SEO/OpenGraph/JSON-LD y prerender SSG de las 3 rutas (`/` [128 KB], `/privacidad`, `/404`).
-- ⬜ Comprar dominio `cellocelloymascello.com`, desplegar en producción (Vercel) y conectar DNS.
+- ✅ Dominio `cellocelloymascello.com` adquirido.
+- ⬜ Desplegar en producción (Vercel) y conectar DNS.
 
 ---
 
@@ -85,4 +86,5 @@
 - ✅ **Semblanza final y 7 videos de YouTube:** Integrados y compilando correctamente.
 - ✅ **Fotografías integradas:** 4 retratos de la maestra (`web/public/images/teacher/lucila-1..4.webp`) y 6 fotos de galería (`web/public/images/gallery/01..06.webp` + miniaturas) optimizadas en WebP.
 - ✅ **OpenGraph y QA final:** `web/public/og-image.png` (`1200×630`) generado y verificado; auditoría estática de accesibilidad, contraste, SEO y SSG aprobada.
-- ⬜ **Dominio y despliegue:** Pendiente de compra `cellocelloymascello.com` y despliegue en producción.
+- ✅ **Dominio `cellocelloymascello.com`:** Adquirido.
+- ⬜ **Despliegue:** Pendiente despliegue en producción (Vercel) y conexión DNS.
