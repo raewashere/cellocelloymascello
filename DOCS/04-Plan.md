@@ -1,6 +1,6 @@
 # 04 · Plan de Trabajo — Cello, cello y más cello
 
-> **Fecha de inicio:** 2026-12-22 · **Última actualización:** 2026-12-26 · **Versión:** 0.5 (Fase 8 completada + ajustes post-revisión)
+> **Fecha de inicio:** 2026-12-22 · **Última actualización:** 2026-12-26 · **Versión:** 1.0 (En producción — `cellocelloymascello.com`)
 > **Cliente:** Lucila García García · **Desarrollador:** Raymundo Torres Díaz
 
 **Leyenda:** ✅ Completado · 🔄 En progreso · ⬜ Pendiente · ⛔ Bloqueado (requiere insumo del cliente)
@@ -20,7 +20,7 @@
 | **Fase 6** | Interactividad y Animaciones (Carrusel 10 fotos, Lightbox, Fachada YouTube, Acordeón) | ✅ |
 | **Fase 7** | Integración de Fotos Reales, IDs de YouTube y Semblanza Final | ✅ |
 | **Fase 8** | Auditoría QA Pre-lanzamiento (Lighthouse ≥ 90, WCAG AA, OpenGraph PNG) | ✅ |
-| **Fase 9** | Despliegue en producción y conexión DNS (`cellocelloymascello.com`) | 🔄 |
+| **Fase 9** | Despliegue en producción y conexión DNS (`cellocelloymascello.com`) | ✅ |
 
 ---
 
@@ -64,7 +64,7 @@
 - ✅ Generar `web/public/og-image.png` (`1200×630`) con logotipo oficial `completo_blanco.png` sobre `#183059`.
 - ✅ Validar QA pre-lanzamiento: 0 placeholders activos, 0 enlaces rotos, 100% imágenes con `alt` y WebP, 100% enlaces externos con `rel="noopener noreferrer"`, contraste WCAG AA verificado (sin texto blanco sobre `#F9A620`), `prefers-reduced-motion`, SEO/OpenGraph/JSON-LD y prerender SSG de las 3 rutas (`/` [128 KB], `/privacidad`, `/404`).
 - ✅ Dominio `cellocelloymascello.com` adquirido.
-- ⬜ Desplegar en producción (Vercel) y conectar DNS.
+- ✅ Desplegado en producción (Vercel) con DNS conectado y visible públicamente en `https://cellocelloymascello.com/`.
 
 ---
 
@@ -86,5 +86,4 @@
 - ✅ **Semblanza final y 7 videos de YouTube:** Integrados y compilando correctamente.
 - ✅ **Fotografías integradas:** 4 retratos de la maestra (`web/public/images/teacher/lucila-1..4.webp`) y 6 fotos de galería (`web/public/images/gallery/01..06.webp` + miniaturas) optimizadas en WebP.
 - ✅ **OpenGraph y QA final:** `web/public/og-image.png` (`1200×630`) generado y verificado; auditoría estática de accesibilidad, contraste, SEO y SSG aprobada.
-- ✅ **Dominio `cellocelloymascello.com`:** Adquirido.
-- ⬜ **Despliegue:** Pendiente despliegue en producción (Vercel) y conexión DNS.
+- ✅ **Dominio `cellocelloymascello.com`:** Adquirido, desplegado en producción y visible públicamente.
