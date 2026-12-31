@@ -51,18 +51,6 @@ import { IconComponent } from '../../shared/icon/icon.component';
           }
         </ul>
 
-        <div class="hidden lg:flex items-center gap-3">
-          <a
-            [href]="whatsappUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="clay-btn bg-diapason-amber text-navy px-5 py-2.5 text-sm"
-          >
-            <app-icon name="whatsapp" cssClass="w-4 h-4" />
-            <span>Agendar por WhatsApp</span>
-          </a>
-        </div>
-
         <!-- Mobile menu button -->
         <button
           type="button"
@@ -96,17 +84,6 @@ import { IconComponent } from '../../shared/icon/icon.component';
               {{ item.label }}
             </a>
           }
-          <div class="pt-3">
-            <a
-              [href]="whatsappUrl"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="clay-btn w-full bg-diapason-amber text-navy px-5 py-3.5 text-base"
-            >
-              <app-icon name="whatsapp" cssClass="w-5 h-5" />
-              <span>Escribir por WhatsApp</span>
-            </a>
-          </div>
         </div>
       }
     </header>
@@ -118,7 +95,6 @@ export class NavbarComponent {
 
   readonly site = this.content.site;
   readonly activeSection = this.scrollSpy.activeSection;
-  readonly whatsappUrl = this.content.getWhatsappUrl();
   readonly menuOpen = signal(false);
 
   toggleMenu(): void {
